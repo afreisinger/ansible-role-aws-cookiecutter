@@ -1,0 +1,10 @@
+{
+  "namespace": "afreisinger",
+  "role_name": "aws_role",
+  "author": "Adrián Freisinger",
+  "description": "Ansible role for AWS",
+  "year": "2026",
+  "_copy_without_render": [
+    ".github/workflows/*.yml"
+  ]
+}

@@ -1,0 +1,20 @@
+---
+# SPDX-License-Identifier: MIT-0
+galaxy_info:
+  role_name: "{{ cookiecutter.role_name }}"
+  namespace: "{{ cookiecutter.namespace }}"
+  author: "{{ cookiecutter.author }}"
+  description: "{{ cookiecutter.description }}"
+
+  license: MIT
+
+  min_ansible_version: "2.12"
+
+  platforms:
+    - name: Ubuntu
+      versions:
+        - noble
+
+  galaxy_tags: []
+
+dependencies: []

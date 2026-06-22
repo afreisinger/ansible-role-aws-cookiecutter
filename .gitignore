@@ -1,0 +1,5 @@
+.ansible/
+.venv/
+# Rendered cookiecutter output (generated roles)
+/ansible-role-test/
+/ansible-role-aws_role/
